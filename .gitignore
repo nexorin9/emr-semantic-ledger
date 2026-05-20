@@ -1,0 +1,46 @@
+# Environment
+.env
+venv/
+.venv/
+node_modules/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+
+# Data and logs
+data/*.csv
+logs/
+*.log
+*.tmp
+*.temp
+
+# Project specific
+score.json
+output/
+*.pdf
+
+# Web
+web/node_modules/.vite/
+web/dist/
+web/.next/
+web/.nuxt/
+
+# Rust
+target/
+
+# Coverage
+.coverage
+htmlcov/
+
+# OS
+.DS_Store
+Thumbs.db
